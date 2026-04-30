@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Agendamiento de Citas</title>
+</head>
+<body>
+    <div>
+        <h1>Sistema de Agendamiento de Citas - Barbería</h1>
+        <p>v1.0</p>
+        
+    </div>
+
+    <div>
+        <h2>Iniciar Sesión</h2>
+        <p>Ingresa tus credenciales para acceder al sistema</p>
+
+        <form>
+
+            <!-- Error general -->
+            <p hidden><strong>Usuario o contraseña incorrectos</strong></p>
+            <p hidden>Verifica tus datos e intenta nuevamente</p>
+
+            <!-- Correo -->
+            <label for="correo">Correo electrónico</label><br>
+            <input type="email" id="correo" name="correo" placeholder="Ingresa tu correo electrónico" required>
+            <small hidden>El correo no es válido</small><br><br>
+
+            <!-- Contraseña -->
+            <label for="password">Contraseña</label><br>
+            <input type="password" id="password" name="password" placeholder="Ingresa tu contraseña" required minlength="6">
+            <small hidden>La contraseña es incorrecta.</small><br><br>
+
+            <a href="#">¿Olvidaste tu contraseña?</a>
+            <br><br>
+
+            <button type="submit">Iniciar sesión</button>
+
+        </form>
+
+        <br>
+
+        <!-- Registro -->
+        <p>¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Agendamiento de Citas</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Enlaces superiores -->
+            <a href="index.html">Inicio</a>
+            <a href="../perfil.html">Perfil</a>
+            <a href="../login.html">Cerrar sesión</a>
+
+            <!-- Menú lateral en lista -->
+            <ul>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="agendar.html">Agendar cita</a></li>
+                <li><a href="citas.html">Mis citas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Agendar cita</h1>
+        <form>
+            <!-- Campos del formulario -->
+            <label for="servicio">Servicio</label><br>
+            <select id="servicio" name="servicio">
+                <option>Corte de cabello</option>
+                <option>Arreglo de barba</option>
+                <option>Corte + barba</option>
+            </select>
+            <br><br>
+
+            <label for="fecha">Fecha</label><br>
+            <input type="date" id="fecha" name="fecha" required>
+            <br><br>
+
+            <label for="hora">Hora</label><br>
+            <input type="time" id="hora" name="hora" required>
+            <br><br>
+
+            <label for="notas">Notas (opcional)</label><br>
+            <textarea id="notas" name="notas"></textarea>
+            <br><br>
+
+            <button type="submit">Confirmar cita</button>
+            <button type="reset">Cancelar</button>
+        </form>
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 Barbería | Sistema de Agendamiento de Citas</p>
+    </footer>
+</body>
+</html>
