@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp | Agenda</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <input
+      class="menu-state"
+      type="checkbox"
+      id="menu-mobile"
+      aria-hidden="true"
+    />
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacion principal">
+        <a class="brand" href="../dashboard-barbero/dashboard-barbero.html">
+          <img src="../../imagenes/icon.png" alt="BarberApp" />
+          <span>BarberApp</span>
+        </a>
+
+        <nav class="side-nav">
+          <a href="../dashboard-barbero/dashboard-barbero.html">
+            <span class="nav-icon home-icon" aria-hidden="true"></span>
+            Inicio
+          </a>
+          <a class="active" href="agenda.html">
+            <span class="nav-icon agenda-icon" aria-hidden="true"></span>
+            Agenda
+          </a>
+          <a href="../servicios/servicios.html">
+            <span class="nav-icon services-icon" aria-hidden="true"></span>
+            Servicios
+          </a>
+          <a href="../reportes/reportes.html">
+            <span class="nav-icon report-icon" aria-hidden="true"></span>
+            Reportes
+          </a>
+          <a href="../../perfil/perfil.html">
+            <span class="nav-icon user-icon" aria-hidden="true"></span>
+            Perfil
+          </a>
+        </nav>
+
+        <p class="sidebar-footer">© 2026 BarberApp</p>
+      </aside>
+
+      <label class="menu-backdrop" for="menu-mobile" aria-hidden="true"></label>
+
+      <div class="page">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <label
+              class="menu-button"
+              for="menu-mobile"
+              aria-label="Abrir menu de navegacion"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+            <label
+              class="menu-close"
+              for="menu-mobile"
+              aria-label="Cerrar menu de navegacion"
+            >
+              <span></span>
+            </label>
+            <a href="../dashboard-barbero/dashboard-barbero.html">
+              <img src="../../imagenes/icon.png" alt="" />
+              <span>BarberApp</span>
+            </a>
+          </div>
+
+          <div class="top-actions">
+            <span class="topbar-user" id="topbarUserName">
+              <span class="user-icon-sm" aria-hidden="true"></span>
+              <span id="topbar-user-text">Carlos Martínez</span>
+            </span>
+            <a class="logout-button" href="#" id="logoutButton">
+              <span class="logout-icon" aria-hidden="true"></span>
+              <span>Cerrar sesión</span>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="agenda-header">
+            <div>
+              <h1>Agenda</h1>
+              <p id="agendaDate">25 de abril de 2026</p>
+            </div>
+            <button class="date-nav-btn" id="refreshBtn">
+              <span class="refresh-icon" aria-hidden="true"></span>
+              Actualizar
+            </button>
+          </section>
+
+          <section class="agenda-table-wrapper">
+            <div class="agenda-table-scroll">
+              <table class="agenda-table">
+                <thead>
+                  <tr>
+                    <th>Hora</th>
+                    <th>Cliente</th>
+                    <th>Servicio</th>
+                    <th>Estado</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="agendaBody">
+                  <!-- Las filas se cargan dinámicamente desde agenda.js -->
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+
+        <footer class="page-footer">
+          <a href="mailto:barberapp.soporte@gmail.com"
+            >barberapp.soporte@gmail.com</a
+          >
+          <span>© 2026 BarberApp. Todos los derechos reservados.</span>
+        </footer>
+      </div>
+    </div>
+    <script src="agenda.js"></script>
+  </body>
+</html>

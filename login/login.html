@@ -1,0 +1,111 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <div class="panel">
+      <main>
+        <div
+          class="login-toast"
+          role="status"
+          aria-live="polite"
+          aria-hidden="true"
+        >
+          <span class="toast-icon" aria-hidden="true">✓</span>
+          <span>Iniciando sesión...</span>
+        </div>
+
+        <section>
+          <div class="logo-box">
+            <img
+              src="../imagenes/icono.png"
+              alt="Icono de BarberApp"
+              class="logo"
+            />
+          </div>
+          <h1>BarberApp</h1>
+          <p>Sistema de Agendamiento de Citas</p>
+        </section>
+
+        <form id="formLogin" novalidate>
+          <div>
+            <label for="correo">Correo electrónico</label>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <img src="icons/envelope.svg" alt="" class="icon-img" />
+              </span>
+              <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="tu@gmail.com"
+                required
+              />
+            </div>
+            <small class="error-message">Ingresa un correo válido.</small>
+          </div>
+
+          <div>
+            <label for="password">Contraseña</label>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <img src="icons/lock.svg" alt="" class="icon-img" />
+              </span>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••"
+                required
+                minlength="6"
+              />
+            </div>
+            <small class="error-message"
+              >La contraseña debe tener al menos 6 caracteres.</small
+            >
+          </div>
+
+          <div class="form-actions">
+            <label class="remember"
+              ><input type="checkbox" aria-label="Recordarme" />
+              Recordarme</label
+            >
+            <a class="forgot" href="#">¿Olvidaste tu contraseña?</a>
+          </div>
+
+          <button type="submit">Iniciar sesión</button>
+        </form>
+
+        <p class="signup">
+          ¿No tienes una cuenta?
+          <a href="../registro/registro.html">Crear cuenta</a>
+        </p>
+        <div class="links-footer">
+          <a href="#">Privacidad</a>
+          <span>•</span>
+          <a href="#">Términos</a>
+        </div>
+      </main>
+      <footer>
+        <p>© 2026 BarberApp. Todos los derechos reservados.</p>
+      </footer>
+    </div>
+    <div id="mensajeError" class="modal-mensaje">
+    <div class="modal-contenido">
+        <div class="icono-error">✖</div>
+
+        <h2>Error</h2>
+
+        <p id="textoError"></p>
+
+        <button id="btnCerrarError">Aceptar</button>
+    </div>
+</div>
+<script src="login.js"></script>
+  </body>
+</html>

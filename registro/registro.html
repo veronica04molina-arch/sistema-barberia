@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BarberApp</title>
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="icon" href="../imagenes/icono.png" type="image/png" />
+    </head>
+    <body>
+        <div class="panel">
+        <main>
+        <section>
+            <div class="logo-box">
+            <img
+                src="../imagenes/icono.png"
+                alt="Icono de BarberApp"
+                class="logo"
+            />
+            </div>
+            <h1>BarberApp</h1>
+            <p>Regístrate y agenda tus citas de manera rápida, fácil y segura.</p>
+        </section>
+
+        <form id="formRegistro" method="post" novalidate>
+            <div>
+            <label for="nombre">Nombre completo</label>
+            <div class="input-group">
+                <span class="input-icon user-icon" aria-hidden="true"></span>
+                <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre aquí"
+                required
+                pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ]+(?:\s+[A-Za-zÁÉÍÓÚáéíóúÑñ]+)+$"
+              />
+            </div>
+            <small class="error-message">Completa este campo.</small>
+          </div>
+
+          <div>
+            <label for="correo">Correo electrónico</label>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <img
+                  src="../login/icons/envelope.svg"
+                  alt=""
+                  class="icon-img"
+                />
+              </span>
+              <input
+                type="email"
+                id="correo"
+                name="correo"
+                placeholder="tu@gmail.com"
+                required
+              />
+            </div>
+            <small class="error-message">Ingresa un correo válido.</small>
+          </div>
+
+          <div>
+            <label for="telefono">Teléfono</label>
+            <div class="input-group">
+              <span class="input-icon phone-icon" aria-hidden="true"></span>
+              <input type="tel" id="telefono" name="telefono" placeholder="3001234567" required maxlength="10" pattern="[0-9]{10}">
+            </div>
+            <small class="error-message">Completa este campo.</small>
+          </div>
+
+          <div>
+            <label for="password">Contraseña</label>
+            <div class="input-group">
+              <span class="input-icon" aria-hidden="true">
+                <img src="../login/icons/lock.svg" alt="" class="icon-img" />
+              </span>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••"
+                required
+                minlength="6"
+              />
+            </div>
+            <small class="error-message"
+              >La contraseña debe tener al menos 6 caracteres.</small
+            >
+          </div>
+
+          <div class="terms-field">
+            <label class="terms" for="terminos">
+              <input type="checkbox" id="terminos" name="terminos" required />
+              Acepto los términos y condiciones
+            </label>
+            <small class="error-message"
+              >Debes aceptar los términos y condiciones.</small
+            >
+          </div>
+
+          <button type="submit">Crear cuenta</button>
+          <div class="google-divider">
+            <span>o</span>
+          </div>
+
+          <div id="g_id_onload"
+            data-client_id="441400428516-7kocd79b52m7rc8avh9maqu6v1370heq.apps.googleusercontent.com"
+            data-context="signup"
+            data-auto_prompt="false"
+            data-callback="handleGoogleRegister">
+          </div>
+
+          <div class="g_id_signin"
+            data-type="standard"
+            data-shape="pill"
+            data-theme="outline"
+            data-text="signup_with"
+            data-size="large"
+            data-logo_alignment="left">
+          </div>
+        </form>
+        <script src="https://accounts.google.com/gsi/client" async defer></script>
+        <script src="registro.js"></script>
+
+        <p class="signin">
+          ¿Ya tienes una cuenta?
+          <a href="../login/login.html">Iniciar sesión</a>
+        </p>
+        <div class="links-footer">
+          <a href="#">Privacidad</a>
+          <span>•</span>
+          <a href="#">Términos</a>
+        </div>
+    </main>
+
+        <footer>
+            <p>© 2026 BarberApp. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+    <!-- Modal de mensajes -->
+<div id="mensajeModal" class="modal">
+
+    <div class="modal-content">
+
+        <div id="modalIcon" class="modal-icon">
+            ✓
+        </div>
+
+        <h2 id="modalTitulo">Título</h2>
+
+        <p id="modalTexto">Mensaje</p>
+
+        <button id="btnAceptar" type="button">
+            Aceptar
+        </button>
+
+    </div>
+</div>
+
+<div id="cuentaExistenteModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cuentaExistenteTitulo">
+  <div class="modal-content">
+    <div class="modal-icon error" aria-hidden="true">!</div>
+    <h2 id="cuentaExistenteTitulo">Cuenta existente</h2>
+    <p id="cuentaExistenteTexto">Ya existe una cuenta registrada con ese correo.</p>
+    <div class="modal-actions">
+      <button id="btnIrLogin" type="button">Iniciar sesión</button>
+      <button id="btnCancelarCuenta" class="secondary-button" type="button">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

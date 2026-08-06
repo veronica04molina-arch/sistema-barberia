@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp | Perfil</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <input
+      class="menu-state"
+      type="checkbox"
+      id="menu-mobile"
+      aria-hidden="true"
+    />
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacion principal">
+        <a class="brand" href="../cliente/dashboard-cliente/index.html">
+          <img src="../imagenes/icon.png" alt="BarberApp" />
+          <span>BarberApp</span>
+        </a>
+
+        <nav class="side-nav">
+          <a href="../cliente/dashboard-cliente/index.html">
+            <span class="nav-icon home-icon" aria-hidden="true"></span>
+            Inicio
+          </a>
+          <a href="../cliente/servicios/servicios.html">
+            <span class="nav-icon services-icon" aria-hidden="true"></span>
+            Servicios
+          </a>
+          <a href="../cliente/citas/citas.html">
+            <span class="nav-icon list-icon" aria-hidden="true"></span>
+            Mis citas
+          </a>
+          <a class="active" href="perfil.html">
+            <span class="nav-icon user-icon" aria-hidden="true"></span>
+            Perfil
+          </a>
+        </nav>
+
+        <p class="sidebar-footer">&copy; 2026 BarberApp</p>
+      </aside>
+
+      <label class="menu-backdrop" for="menu-mobile" aria-hidden="true"></label>
+
+      <div class="page">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <label
+              class="menu-button"
+              for="menu-mobile"
+              aria-label="Abrir menu de navegacion"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+            <a href="../cliente/dashboard-cliente/index.html">
+              <img src="../imagenes/icon.png" alt="BarberApp" />
+              <span>BarberApp</span>
+            </a>
+          </div>
+
+          <div class="top-actions">
+            <a
+              class="profile-pill"
+              href="perfil.html"
+              aria-label="Ir al perfil"
+            >
+              <span class="profile-icon" aria-hidden="true"></span>
+              <span id="profile-user-name">Carlos Martínez</span>
+            </a>
+            <a class="logout-button" href="../login/login.html">
+              <span class="logout-icon" aria-hidden="true"></span>
+              <span>Cerrar sesi&oacute;n</span>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <!-- Encabezado -->
+          <section class="profile-header">
+            <div class="profile-avatar">
+              <span class="avatar-icon" aria-hidden="true"></span>
+            </div>
+            <div>
+              <h1>Mi Perfil</h1>
+              <p>Administra tu informaci&oacute;n personal y seguridad.</p>
+            </div>
+          </section>
+
+          <!-- Informaci&oacute;n registrada -->
+          <section class="profile-section">
+            <h2>Informaci&oacute;n registrada</h2>
+
+            <div class="profile-info-grid">
+              <div class="profile-field">
+                <span class="field-label">Nombre completo</span>
+                <strong class="field-value" id="profile-name">Carlos Mart&iacute;nez</strong>
+              </div>
+
+              <div class="profile-field">
+                <span class="field-label">Correo electr&oacute;nico</span>
+                <strong class="field-value" id="profile-email">carlos.martinez@email.com</strong>
+              </div>
+
+              <div class="profile-field">
+                <span class="field-label">Tel&eacute;fono</span>
+                <strong class="field-value" id="profile-phone">300 123 4567</strong>
+              </div>
+
+              <div class="profile-field">
+                <span class="field-label">Rol</span>
+                <strong class="field-value" id="profile-role">Cliente</strong>
+              </div>
+            </div>
+          </section>
+
+          <!-- Cambiar contrase&ntilde;a -->
+          <section class="profile-section">
+            <h2>Cambiar contrase&ntilde;a</h2>
+
+            <form class="password-form" id="password-form">
+              <div class="form-group">
+                <label for="actual">Contrase&ntilde;a actual</label>
+                <input type="password" id="actual" name="actual" placeholder="Ingresa tu contrase&ntilde;a actual" required />
+              </div>
+
+              <div class="form-group">
+                <label for="nueva">Nueva contrase&ntilde;a</label>
+                <input type="password" id="nueva" name="nueva" placeholder="Ingresa tu nueva contrase&ntilde;a" required />
+              </div>
+
+              <div class="form-group">
+                <label for="confirmar">Confirmar nueva contrase&ntilde;a</label>
+                <input type="password" id="confirmar" name="confirmar" placeholder="Repite la nueva contrase&ntilde;a" required />
+              </div>
+
+              <button type="submit" class="save-btn">Guardar cambios</button>
+            </form>
+          </section>
+        </main>
+
+        <!-- Pie de p&aacute;gina -->
+        <footer class="page-footer">
+          <a href="mailto:barberapp.soporte@gmail.com">barberapp.soporte@gmail.com</a>
+          <span>&copy; 2026 BarberApp. Todos los derechos reservados.</span>
+        </footer>
+      </div><!-- /.page -->
+    </div><!-- /.app-shell -->
+  </body>
+</html>

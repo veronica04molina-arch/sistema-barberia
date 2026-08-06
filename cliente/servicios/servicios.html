@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp | Servicios</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <input
+      class="menu-state"
+      type="checkbox"
+      id="menu-mobile"
+      aria-hidden="true"
+    />
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacion principal">
+        <a class="brand" href="../dashboard-cliente/index.html">
+          <img src="../../imagenes/icon.png" alt="BarberApp" />
+          <span>BarberApp</span>
+        </a>
+
+        <nav class="side-nav">
+          <a href="../dashboard-cliente/index.html">
+            <span class="nav-icon home-icon" aria-hidden="true"></span>
+            Inicio
+          </a>
+          <a class="active" href="servicios.html">
+            <span class="nav-icon services-icon" aria-hidden="true"></span>
+            Servicios
+          </a>
+          <a href="../agendar/agendar.html">
+            <span class="nav-icon calendar-icon" aria-hidden="true"></span>
+            Agendar cita
+          </a>
+          <a href="../citas/citas.html">
+            <span class="nav-icon list-icon" aria-hidden="true"></span>
+            Mis citas
+          </a>
+          <a href="../../perfil/perfil.html">
+            <span class="nav-icon user-icon" aria-hidden="true"></span>
+            Perfil
+          </a>
+        </nav>
+
+        <p class="sidebar-footer">© 2026 BarberApp</p>
+      </aside>
+
+      <label class="menu-backdrop" for="menu-mobile" aria-hidden="true"></label>
+
+      <div class="page">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <label
+              class="menu-button"
+              for="menu-mobile"
+              aria-label="Abrir menu de navegacion"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+            <a href="../dashboard-cliente/index.html">
+              <img src="../../imagenes/icon.png" alt="BarberApp" />
+              <span>BarberApp</span>
+            </a>
+          </div>
+
+          <div class="top-actions">
+            <a
+              class="profile-pill"
+              href="../../perfil/perfil.html"
+              aria-label="Ir al perfil"
+            >
+              <span class="profile-icon" aria-hidden="true"></span>
+              <span id="profile-user-name"></span>
+            </a>
+            <a class="logout-button" href="../../login/login.html">
+              <span class="logout-icon" aria-hidden="true"></span>
+              <span>Cerrar sesión</span>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="services-header">
+            <h1>Servicios disponibles</h1>
+            <p>
+              Explora los servicios disponibles y elige el que deseas agendar.
+            </p>
+          </section>
+
+          <section
+            class="services-grid"
+            id="services-container"
+            aria-label="Lista de servicios disponibles">
+          </section>
+          </section>
+
+          <section class="help-panel">
+            <h2>¿Necesitas ayuda?</h2>
+            <p>
+              Comunícate con nuestro equipo de soporte y te guiaremos en lo que necesites.
+            </p>
+            <a class="help-link" href="mailto:barberapp.soporte@gmail.com">
+              barberapp.soporte@gmail.com
+            </a>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="servicios.js"></script>
+  </body>
+</html>

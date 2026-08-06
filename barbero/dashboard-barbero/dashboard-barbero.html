@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp | Inicio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <input
+      class="menu-state"
+      type="checkbox"
+      id="menu-mobile"
+      aria-hidden="true"
+    />
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacion principal">
+        <a class="brand" href="dashboard-barbero.html">
+          <img src="../../imagenes/icon.png" alt="BarberApp" />
+          <span>BarberApp</span>
+        </a>
+
+        <nav class="side-nav">
+          <a class="active" href="dashboard-barbero.html">
+            <span class="nav-icon home-icon" aria-hidden="true"></span>
+            Inicio
+          </a>
+          <a href="../agenda/agenda.html">
+            <span class="nav-icon agenda-icon" aria-hidden="true"></span>
+            Agenda
+          </a>
+          <a href="../servicios/servicios.html">
+            <span class="nav-icon services-icon" aria-hidden="true"></span>
+            Servicios
+          </a>
+          <a href="../reportes/reportes.html">
+            <span class="nav-icon report-icon" aria-hidden="true"></span>
+            Reportes
+          </a>
+          <a href="../../perfil/perfil.html">
+            <span class="nav-icon user-icon" aria-hidden="true"></span>
+            Perfil
+          </a>
+        </nav>
+
+        <p class="sidebar-footer">© 2026 BarberApp</p>
+      </aside>
+
+      <label class="menu-backdrop" for="menu-mobile" aria-hidden="true"></label>
+
+      <div class="page">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <label
+              class="menu-button"
+              for="menu-mobile"
+              aria-label="Abrir menu de navegacion"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+            <label
+              class="menu-close"
+              for="menu-mobile"
+              aria-label="Cerrar menu de navegacion"
+            >
+              <span></span>
+            </label>
+            <a href="dashboard-barbero.html">
+              <img src="../../imagenes/icon.png" alt="" />
+              <span>BarberApp</span>
+            </a>
+          </div>
+
+          <div class="top-actions">
+            <span class="topbar-user" id="topbarUserName">
+              <span class="user-icon-sm" aria-hidden="true"></span>
+              Carlos Martínez
+            </span>
+            <a class="logout-button" href="#" id="logoutButton">
+              <span class="logout-icon" aria-hidden="true"></span>
+              <span>Cerrar sesión</span>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="welcome-card welcome-card-barber">
+            <div class="welcome-row">
+              <div class="welcome-text">
+                <h1>
+                  Bienvenido, <span id="welcome-user-name">Carlos Martínez</span>
+                </h1>
+                <p>
+                  Administra las citas, confirma servicios y organiza tu jornada
+                  de forma rápida y sencilla.
+                </p>
+              </div>
+              <div class="welcome-date" id="currentDate"></div>
+            </div>
+          </section>
+
+          <section class="stats-grid" aria-label="Estadisticas de citas">
+            <article class="stat-card">
+              <span class="stat-icon today-icon" aria-hidden="true"></span>
+              <div class="stat-body">
+                <strong class="stat-number" id="citasHoy">12</strong>
+                <span class="stat-label">Citas de hoy</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon pending-icon" aria-hidden="true"></span>
+              <div class="stat-body">
+                <strong class="stat-number" id="citasPendientes">5</strong>
+                <span class="stat-label">Pendientes</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon confirmed-icon" aria-hidden="true"></span>
+              <div class="stat-body">
+                <strong class="stat-number" id="citasConfirmadas">4</strong>
+                <span class="stat-label">Confirmadas</span>
+              </div>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon completed-icon" aria-hidden="true"></span>
+              <div class="stat-body">
+                <strong class="stat-number" id="citasCompletadas">3</strong>
+                <span class="stat-label">Completadas</span>
+              </div>
+            </article>
+          </section>
+
+          <section class="next-appointment-section">
+            <article class="appointment-card next-appointment-card">
+              <h2>
+                <span class="clock-icon" aria-hidden="true"></span>
+                Próxima cita
+              </h2>
+
+              <dl class="appointment-list">
+                <div>
+                  <dt>Estado</dt>
+                  <dd id="nextEstado">Confirmada</dd>
+                </div>
+                <div>
+                  <dt>Cliente</dt>
+                  <dd id="nextCliente">Juan Pérez</dd>
+                </div>
+                <div>
+                  <dt>Servicio</dt>
+                  <dd id="nextServicio">Corte + Barba</dd>
+                </div>
+                <div>
+                  <dt>Fecha</dt>
+                  <dd id="nextFecha">Lunes, 2 de Junio</dd>
+                </div>
+                <div>
+                  <dt>Hora</dt>
+                  <dd id="nextHora">10:30 AM</dd>
+                </div>
+              </dl>
+
+              <a class="details-button" href="../agenda/agenda.html"
+                >Ver detalles</a
+              >
+            </article>
+          </section>
+        </main>
+
+        <footer class="page-footer">
+          <a href="mailto:barberapp.soporte@gmail.com"
+            >barberapp.soporte@gmail.com</a
+          >
+          <span>© 2026 BarberApp. Todos los derechos reservados.</span>
+        </footer>
+      </div>
+    </div>
+    <script src="dashboard-barbero.js"></script>
+  </body>
+</html>

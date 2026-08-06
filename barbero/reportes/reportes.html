@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberApp | Reportes</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="../../imagenes/icono.png" type="image/png" />
+  </head>
+  <body>
+    <input
+      class="menu-state"
+      type="checkbox"
+      id="menu-mobile"
+      aria-hidden="true"
+    />
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacion principal">
+        <a class="brand" href="../dashboard-barbero/dashboard-barbero.html">
+          <img src="../../imagenes/icon.png" alt="BarberApp" />
+          <span>BarberApp</span>
+        </a>
+
+        <nav class="side-nav">
+          <a href="../dashboard-barbero/dashboard-barbero.html">
+            <span class="nav-icon home-icon" aria-hidden="true"></span>
+            Inicio
+          </a>
+          <a href="../agenda/agenda.html">
+            <span class="nav-icon agenda-icon" aria-hidden="true"></span>
+            Agenda
+          </a>
+          <a href="../servicios/servicios.html">
+            <span class="nav-icon services-icon" aria-hidden="true"></span>
+            Servicios
+          </a>
+          <a class="active" href="reportes.html">
+            <span class="nav-icon report-icon" aria-hidden="true"></span>
+            Reportes
+          </a>
+          <a href="../../perfil/perfil.html">
+            <span class="nav-icon user-icon" aria-hidden="true"></span>
+            Perfil
+          </a>
+        </nav>
+
+        <p class="sidebar-footer">&copy; 2026 BarberApp</p>
+      </aside>
+
+      <label class="menu-backdrop" for="menu-mobile" aria-hidden="true"></label>
+
+      <div class="page">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <label
+              class="menu-button"
+              for="menu-mobile"
+              aria-label="Abrir menu de navegacion"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </label>
+            <label
+              class="menu-close"
+              for="menu-mobile"
+              aria-label="Cerrar menu de navegacion"
+            >
+              <span></span>
+            </label>
+            <a href="../dashboard-barbero/dashboard-barbero.html">
+              <img src="../../imagenes/icon.png" alt="" />
+              <span>BarberApp</span>
+            </a>
+          </div>
+
+          <div class="top-actions">
+            <span class="topbar-user" id="topbarUserName">
+              <span class="user-icon-sm" aria-hidden="true"></span>
+              Carlos Martínez
+            </span>
+            <a class="logout-button" href="#" id="logoutButton">
+              <span class="logout-icon" aria-hidden="true"></span>
+              <span>Cerrar sesi&oacute;n</span>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="page-header">
+            <h1>Reportes</h1>
+            <p class="page-subtitle">Visualiza las estad&iacute;sticas de tu barber&iacute;a</p>
+          </section>
+
+          <section class="filter-section">
+            <form class="filter-form" id="filterForm">
+              <div class="filter-group">
+                <label for="fechaDesde">Desde:</label>
+                <input type="date" id="fechaDesde" name="desde" />
+              </div>
+              <div class="filter-group">
+                <label for="fechaHasta">Hasta:</label>
+                <input type="date" id="fechaHasta" name="hasta" />
+              </div>
+              <button class="filter-btn" type="submit">Filtrar</button>
+            </form>
+          </section>
+
+          <section class="charts-grid">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <h2>Estado de las citas</h2>
+                <span class="chart-period" id="citasPeriod">Per&iacute;odo actual</span>
+              </div>
+              <div class="chart-body">
+                <div class="chart-container">
+                  <canvas id="donutChart" width="280" height="280"></canvas>
+                </div>
+                <div class="chart-legend" id="donutLegend">
+                  <div class="legend-item" data-estado="Completadas">
+                    <span class="legend-dot" style="background: #2ecc71"></span>
+                    <span class="legend-label">Completadas</span>
+                    <span class="legend-value" id="completadasCount">0</span>
+                  </div>
+                  <div class="legend-item" data-estado="Confirmadas">
+                    <span class="legend-dot" style="background: #2f63ee"></span>
+                    <span class="legend-label">Confirmadas</span>
+                    <span class="legend-value" id="confirmadasCount">0</span>
+                  </div>
+                  <div class="legend-item" data-estado="Pendientes">
+                    <span class="legend-dot" style="background: #f39c12"></span>
+                    <span class="legend-label">Pendientes</span>
+                    <span class="legend-value" id="pendientesCount">0</span>
+                  </div>
+                  <div class="legend-item" data-estado="Canceladas">
+                    <span class="legend-dot" style="background: #e32727"></span>
+                    <span class="legend-label">Canceladas</span>
+                    <span class="legend-value" id="canceladasCount">0</span>
+                  </div>
+                </div>
+              </div>
+              <p class="chart-hint">Haz clic en una secci&oacute;n del gr&aacute;fico para ver los detalles</p>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <h2>Servicios m&aacute;s solicitados</h2>
+                <span class="chart-period">Per&iacute;odo actual</span>
+              </div>
+              <div class="chart-body chart-body-bar">
+                <div class="chart-container">
+                  <canvas id="barChart" width="360" height="240"></canvas>
+                </div>
+                <div class="servicios-ranking" id="serviciosRanking">
+                  <div class="ranking-item" data-servicio="Corte de cabello">
+                    <span class="ranking-number">1</span>
+                    <span class="ranking-name">Corte de cabello</span>
+                    <span class="ranking-count">25</span>
+                  </div>
+                  <div class="ranking-item" data-servicio="Corte + barba">
+                    <span class="ranking-number">2</span>
+                    <span class="ranking-name">Corte + barba</span>
+                    <span class="ranking-count">18</span>
+                  </div>
+                  <div class="ranking-item" data-servicio="Arreglo de barba">
+                    <span class="ranking-number">3</span>
+                    <span class="ranking-name">Arreglo de barba</span>
+                    <span class="ranking-count">12</span>
+                  </div>
+                  <div class="ranking-item" data-servicio="Tinte">
+                    <span class="ranking-number">4</span>
+                    <span class="ranking-name">Tinte</span>
+                    <span class="ranking-count">8</span>
+                  </div>
+                  <div class="ranking-item" data-servicio="Corte infantil">
+                    <span class="ranking-number">5</span>
+                    <span class="ranking-name">Corte infantil</span>
+                    <span class="ranking-count">5</span>
+                  </div>
+                </div>
+              </div>
+              <p class="chart-hint">Haz clic en una barra o en un servicio del ranking para ver los detalles</p>
+            </article>
+          </section>
+        </main>
+
+        <footer class="page-footer">
+          <a href="mailto:barberapp.soporte@gmail.com"
+            >barberapp.soporte@gmail.com</a
+          >
+          <span>&copy; 2026 BarberApp. Todos los derechos reservados.</span>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Drawer overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- Drawer panel -->
+    <aside class="drawer-panel" id="drawerPanel" aria-label="Panel de detalles">
+      <div class="drawer-header">
+        <h3 id="drawerTitle">Detalles</h3>
+        <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Cerrar panel">&times;</button>
+      </div>
+      <div class="drawer-body" id="drawerBody">
+        <!-- Contenido generado dinámicamente -->
+      </div>
+      <div class="drawer-footer">
+        <button class="drawer-close-action" id="drawerCloseAction">Cerrar</button>
+      </div>
+    </aside>
+
+    <script src="reportes.js"></script>
+  </body>
+</html>
